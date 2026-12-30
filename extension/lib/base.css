@@ -1,0 +1,147 @@
+:root
+{
+	color-scheme : light dark;
+
+	--bg     : #f4f4f5;
+	--card   : #fff;
+	--text   : #18181b;
+	--muted  : #63636b;
+	--line   : #dcdce0;
+	--accent : #2563eb;
+	--danger : #b91c1c;
+}
+
+@media ( prefers-color-scheme : dark )
+{
+	:root
+	{
+		--bg     : #18181b;
+		--card   : #232327;
+		--text   : #f4f4f5;
+		--muted  : #a1a1aa;
+		--line   : #3a3a40;
+		--accent : #60a5fa;
+		--danger : #f87171;
+	}
+}
+
+*
+{
+	box-sizing : border-box;
+}
+
+body
+{
+	margin     : 0;
+	font       : 14px / 1.4 system-ui, sans-serif;
+	background : var( --bg );
+	color      : var( --text );
+}
+
+button, input, select
+{
+	font          : inherit;
+	color         : inherit;
+	background    : var( --card );
+	border        : 1px solid var( --line );
+	border-radius : 6px;
+	padding       : 5px 9px;
+	min-width     : 0;
+}
+
+button
+{
+	cursor : pointer;
+}
+
+button:hover
+{
+	border-color : var( --muted );
+}
+
+button:disabled
+{
+	cursor  : default;
+	opacity : .45;
+}
+
+:focus-visible
+{
+	outline        : 2px solid var( --accent );
+	outline-offset : 1px;
+}
+
+[ hidden ]
+{
+	display : none !important;
+}
+
+.muted
+{
+	color     : var( --muted );
+	font-size : 12px;
+}
+
+.dot
+{
+	width         : 10px;
+	height        : 10px;
+	border-radius : 50%;
+	flex          : none;
+	background    : var( --c );
+}
+
+.blue
+{
+	--c : #3b82f6;
+}
+
+.cyan
+{
+	--c : #06b6d4;
+}
+
+.green
+{
+	--c : #22c55e;
+}
+
+.yellow
+{
+	--c : #eab308;
+}
+
+.orange
+{
+	--c : #f97316;
+}
+
+.red
+{
+	--c : #ef4444;
+}
+
+.pink
+{
+	--c : #ec4899;
+}
+
+.purple
+{
+	--c : #a855f7;
+}
+
+.grey
+{
+	--c : #9ca3af;
+}
+
+.white
+{
+	--c : #fff;
+}
+
+.dot.white
+{
+	box-shadow : 0 0 0 1px var( --muted );
+}

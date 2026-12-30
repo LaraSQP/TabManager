@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang = "en">
+
+	<head>
+		<meta charset = "utf-8">
+		<title>TabManager</title>
+		<link rel = "stylesheet" href = "../lib/base.css">
+		<link rel = "stylesheet" href = "popup.css">
+	</head>
+
+	<body>
+		<header>
+			<strong>TabManager</strong>
+			<button id = "edit" type = "button">Edit groups</button>
+		</header>
+
+		<ul id = "groups"></ul>
+		<p  id = "status" role = "status" class = "muted"></p>
+
+		<form id = "save">
+			<div class = "row">
+				<button id = "pick-tab"   type = "button">This tab</button>
+				<button id = "pick-group" type = "button">This group</button>
+			</div>
+			<details>
+				<summary id = "summary">Choose tabs</summary>
+				<ul      id = "tabs"></ul>
+			</details>
+			<label>Save to <select id = "target"></select></label>
+			<input  id = "name"   type = "text" placeholder = "New group name" aria-label = "New group name">
+			<button id = "submit" type = "submit">Save</button>
+		</form>
+
+		<script type = "module" src  = "popup.js"></script>
+	</body>
+
+</html>

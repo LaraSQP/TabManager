@@ -1,0 +1,156 @@
+body
+{
+	width      : 320px;
+	padding    : 12px;
+	background : var( --card );
+}
+
+header, .row
+{
+	display     : flex;
+	gap         : 6px;
+	align-items : center;
+}
+
+header
+{
+	justify-content : space-between;
+	margin-bottom   : 10px;
+}
+
+form
+{
+	display     : grid;
+	gap         : 6px;
+	border-top  : 1px solid var( --line );
+	padding-top : 10px;
+}
+
+.row button
+{
+	flex : 1;
+}
+
+label
+{
+	display     : flex;
+	align-items : center;
+	gap         : 8px;
+}
+
+select
+{
+	flex : 1;
+}
+
+ul
+{
+	list-style : none;
+	margin     : 0;
+	padding    : 0;
+}
+
+#tabs
+{
+	max-height : 160px;
+	overflow-y : auto;
+	margin-top : 4px;
+}
+
+#tabs label
+{
+	padding : 3px 0;
+}
+
+#tabs span, #groups .name
+{
+	overflow      : hidden;
+	text-overflow : ellipsis;
+	white-space   : nowrap;
+}
+
+#submit
+{
+	background   : var( --accent );
+	border-color : var( --accent );
+	color        : var( --card );
+}
+
+#status
+{
+	margin     : 6px 0;
+	min-height : 17px;
+}
+
+#groups
+{
+	max-height : 220px;
+	overflow-y : auto;
+}
+
+#groups > li:last-child
+{
+	border-bottom : 1px solid var( --line );
+}
+
+#groups .group
+{
+	border-top : 1px solid var( --line );
+}
+
+#groups .line
+{
+	display     : flex;
+	align-items : center;
+}
+
+#groups button
+{
+	display       : flex;
+	gap           : 8px;
+	align-items   : center;
+	border        : 0;
+	border-radius : 0;
+	padding       : 9px 2px;
+	text-align    : left;
+}
+
+#groups .open
+{
+	flex : 1;
+}
+
+#groups .toggle
+{
+	width           : 22px;
+	justify-content : center;
+	padding         : 9px 0;
+	color           : var( --muted );
+}
+
+#groups button:hover
+{
+	background : var( --bg );
+}
+
+#groups .name
+{
+	flex : 1;
+}
+
+#groups .contents
+{
+	margin        : 0 0 8px 22px;
+	padding-left  : 12px;
+	border-left   : 2px solid var( --line );
+	font-size     : 13px;
+	color         : var( --muted );
+}
+
+#groups .contents li
+{
+	overflow      : hidden;
+	text-overflow : ellipsis;
+	white-space   : nowrap;
+	padding       : 2px 0;
+}

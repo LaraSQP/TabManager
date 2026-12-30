@@ -1,0 +1,28 @@
+{
+	"manifest_version"       : 3,
+	"name"                   : "TabManager",
+	"version"                : "1.2.1",
+	"description"            : "Save sets of tabs, edit and reorder them, and reopen them as a tab group.",
+	"minimum_chrome_version" : "102",
+	"permissions"            : [ "storage", "tabs", "tabGroups" ],
+	"background"             : { "service_worker": "background.js", "type": "module" },
+	"action":
+	{
+		"default_title" : "TabManager",
+		"default_popup" : "popup/popup.html",
+		"default_icon":
+		{
+			"16" : "icons/16.png",
+			"32" : "icons/32.png"
+		}
+	},
+	"icons":
+	{
+		"16"  : "icons/16.png",
+		"32"  : "icons/32.png",
+		"48"  : "icons/48.png",
+		"128" : "icons/128.png"
+	},
+	"options_ui" : { "page": "editor/editor.html", "open_in_tab": true },
+	"commands"   : { "_execute_action": {} }
+}

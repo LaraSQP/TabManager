@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang = "en">
+
+	<head>
+		<meta charset = "utf-8">
+		<meta name    = "viewport" content = "width=device-width, initial-scale=1">
+		<title>TabManager: edit groups</title>
+		<link rel = "icon"       href = "../icons/32.png">
+		<link rel = "stylesheet" href = "../lib/base.css">
+		<link rel = "stylesheet" href = "editor.css">
+	</head>
+
+	<body>
+		<main>
+			<header>
+				<h1>TabManager</h1>
+				<span   id = "status"    role = "status" class  = "muted"></span>
+				<button id = "add-group" type = "button">New group</button>
+				<button id = "import"    type = "button">Import</button>
+				<button id = "export"    type = "button">Export</button>
+				<input  id = "file"      type = "file"   accept = ".json,application/json" hidden>
+			</header>
+			<div id = "groups"></div>
+		</main>
+		<div id = "toast" hidden>
+			<span   id = "toast-text" role = "status"></span>
+			<button id = "undo"       type = "button">Undo</button>
+		</div>
+		<script type = "module" src = "editor.js"></script>
+	</body>
+
+</html>
