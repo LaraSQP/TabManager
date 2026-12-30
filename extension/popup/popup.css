@@ -140,11 +140,11 @@ ul
 
 #groups .contents
 {
-	margin        : 0 0 8px 22px;
-	padding-left  : 12px;
-	border-left   : 2px solid var( --line );
-	font-size     : 13px;
-	color         : var( --muted );
+	margin       : 0 0 8px 22px;
+	padding-left : 12px;
+	border-left  : 2px solid var( --line );
+	font-size    : 13px;
+	color        : var( --muted );
 }
 
 #groups .contents li
@@ -153,4 +153,26 @@ ul
 	text-overflow : ellipsis;
 	white-space   : nowrap;
 	padding       : 2px 0;
+}
+
+#groups .contents li
+{
+	padding : 1px 0;
+}
+
+#groups .contents button
+{
+	display       : block;
+	width         : 100%;
+	padding       : 3px 6px;
+	color         : var( --text );
+	overflow      : hidden;
+	text-overflow : ellipsis;
+	white-space   : nowrap;
+	border-radius : 4px;
+}
+
+#groups .contents button:hover
+{
+	text-decoration : underline;
 }
