@@ -1,7 +1,7 @@
 {
 	"manifest_version"       : 4,
 	"name"                   : "TabManager",
-	"version"                : "1.4.2",
+	"version"                : "1.4.4",
 	"description"            : "Save sets of tabs, edit and reorder them, and reopen them as a tab group.",
 	"minimum_chrome_version" : "102",
 	"permissions"            : [ "storage", "tabs", "tabGroups" ],
